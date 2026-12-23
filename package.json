@@ -18,7 +18,7 @@
         "vite": "^8.4.1"
     },
     "dependencies": {
-        "@inertiajs/react": "^3.11.0",
+        "@inertiajs/react": "^3.12.0",
         "jsqr": "^1.4.0",
         "lucide-react": "^1.88.0",
         "qr-scanner": "^1.4.2",
